@@ -1,0 +1,24 @@
+{
+  "name": "water_collectors",
+  "namespace": "ec_sgriffin",
+  "version_number": "1.0.0",
+  "description": "All professions can buy Water Guns and hire Collectors through the second-highest tier, with all original top-tier access preserved.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "EC-SGRIFFIN"
+      ],
+      "tags": [
+        "gameplay"
+      ],
+      "compatible_mod_loader_version": [
+        "7.0.1"
+      ],
+      "compatible_game_version": [
+        "1.4.1.1"
+      ]
+    }
+  }
+}
