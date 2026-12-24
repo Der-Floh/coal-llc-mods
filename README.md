@@ -49,6 +49,7 @@ Every mod in this repository has its own README with all its settings, linked fr
 | [Employee Balance Mod](#employee-balance-mod-ingenitus-employee_balance_mod) | Ingenitus | Bomber and elementalist tiers mine faster as they rank up                   |
 | [Extra Passives Mod](#extra-passives-mod-ingenitus-extra_passives_mod) | Ingenitus | Ten new passives for guns, axes, vacuum, drill, earthquake and bombs              |
 | [Move Speed Slider Mod](#move-speed-slider-mod-ingenitus-move_speed_slider_mod) | Ingenitus | Walk Speed slider (Tab) that can raise walking up to sprint speed                  |
+| [Water Guns and Collectors](#water-guns-and-collectors-ec_sgriffin-water_collectors) | EC-SGRIFFIN | Water Guns and Collectors for professions blocked from them, up to the second-highest tier |
 | [AutoPassiveChooser](#other-mods-not-by-me)                        | NanobotZ | Automatically selects passives on level-up based on a configurable priority list        |
 | [garethwhite-prog's mods](#other-mods-not-by-me)                   | garethwhite-prog | 26 mods: weapons, explosives, employees, shop upgrades, utilities and more              |
 
@@ -383,6 +384,18 @@ All bomb and earthquake blasts are limited to 48 tiles (the loaded area around t
 Adds a **Walk Speed** slider to the passive bonuses panel (Tab). Walking can be raised up to your current sprint speed and never past it: the sprint passive, the sprint slider and the speed quest reward all count. Handy with auto-sprint, or to move at sprint pace without holding the key.
 
 The value is stored in the mod config (`walk_speed_bonus`, set by the slider), not in your save, so removing the mod leaves saves untouched. Besides that, only `enabled` in the config file.
+
+---
+
+### [Water Guns and Collectors](src/ec_sgriffin/ec_sgriffin-water_collectors/README.md) (`ec_sgriffin-water_collectors`)
+
+Opens the **Water Gun** and **Collector** lines to professions that are normally blocked from them. Professions that already have the top tiers keep them.
+
+- Water Guns: up to the Powerful Water Gun. The Ungodly Water Gun and the Water Staff keep their vanilla class rules.
+- Collectors: up to the Strong Collector, including the Lightning Collector branch. The Mighty Collector stays exclusive to professions that already have it.
+- A profession that needs an Intern for its first Collector promotion can hire one.
+
+Applies to new runs and existing saves. No configuration options.
 
 ---
 
